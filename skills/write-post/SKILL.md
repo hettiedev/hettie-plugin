@@ -31,6 +31,7 @@ HTML in a post is shown as text, not run.
 ## Images
 
 - **Unsplash**: `search_unsplash`, then `feature_image: "unsplash:<id>"` or `{% image src="unsplash:<id>" alt="…" /%}` in the body. Hettie picks the photo, keeps it on Unsplash and credits the photographer. Keep that credit.
+- **Generated with AI**, only when the person asks for one (each new image costs money and takes about 30 seconds): `generate_image` with the site and a description (subject and style, for example "a political cartoon of …"), then pass the `name` it returns as `feature_image`, or use it in the body as `{% image src="/_hettie/media/<name>" alt="…" /%}`. Make the image first, then the post. If it says Image generation is off, tell the person they can switch it on in Settings › Labs.
 - **The person's own image at a public URL**: `upload_media_from_url`, then use the URL it returns.
 - **Already uploaded**: `list_media` shows the site's files and their URLs.
 
