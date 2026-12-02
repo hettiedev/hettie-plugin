@@ -9,7 +9,7 @@ description: Write, edit, schedule or publish a blog post on a Hettie site. Use 
 
 Posts live in Hettie, not in the site's files, so they go live without publishing the site again. Use the Hettie connector's tools.
 
-1. Find the site with `list_sites` unless the person named it. Read `list_posts` to match the tone and avoid repeating a topic.
+1. Find the site with `list_sites` unless the person named it. Call `get_brand`: when Brand is on and the site has a voice, follow it in everything you write for that site. Read `list_posts` to match the tone and avoid repeating a topic.
 2. Draft the post and show it to the person before saving, unless they asked you to go ahead.
 3. Save it as a draft with `create_post`: `title`, `body`, and a `description` of at most 160 characters for search and link previews. Add `tags` when the site uses them. Leave `slug` out to have it made from the title.
 4. Publish only when the person says so: `publish_post`, with `date` (ISO, like `2026-12-01T09:00:00Z`) to schedule it. Otherwise tell them it is a draft they can read in Hettie under Posts.
